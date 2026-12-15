@@ -1,1 +1,34 @@
-{"expo":{"name":"A1 Street Billing","slug":"a1-street-billing","version":"1.0.0","icon":"./assets/icon.png","android":{"package":"com.a1street.billing"},"plugins":["expo-notifications","expo-camera","expo-image-picker"],"web":{"bundler":"metro"}}}
+{
+  "expo": {
+    "name": "A1 Street Billing",
+    "slug": "a1-street-billing",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": { "image": "./assets/icon.png", "resizeMode": "contain", "backgroundColor": "#ffffff" },
+    "android": {
+      "package": "com.a1street.billing",
+      "versionCode": 2,
+      "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#ffffff" },
+      "permissions": ["CAMERA", "BLUETOOTH", "BLUETOOTH_ADMIN", "BLUETOOTH_CONNECT", "BLUETOOTH_SCAN", "ACCESS_FINE_LOCATION", "VIBRATE", "INTERNET"]
+    },
+    "ios": { "bundleIdentifier": "com.a1street.billing", "supportsTablet": true },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "Allow A1 Billing to scan barcodes and take product photos." }],
+      ["expo-image-picker", { "photosPermission": "Allow A1 Billing to choose product photos.", "cameraPermission": "Allow A1 Billing to take product photos." }],
+      ["expo-media-library", { "savePhotosPermission": "Allow A1 Billing to save bill images.", "isAccessMediaLocationEnabled": false }],
+      ["react-native-ble-plx", { "isBackgroundEnabled": false, "modes": [], "bluetoothAlwaysPermission": "Allow A1 Billing to connect to your Bluetooth printer." }]
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./public/icon-192.png",
+      "name": "A1 Street Billing",
+      "shortName": "A1 Billing",
+      "themeColor": "#06264a",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
